@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "eas-app-stores": {
+      "commit": "1223b9b2e3e2081f6728369472601990515d9c58",
+      "computedHash": "1e7f6e78962fee16491dc004a32656021c972f7f3500222b0e26a115ee3e868c",
+      "skillPath": "plugins/expo/skills/eas-app-stores/SKILL.md",
+      "source": "expo/skills",
+      "sourceType": "github"
+    },
+    "expo-animation": {
+      "commit": "1223b9b2e3e2081f6728369472601990515d9c58",
+      "computedHash": "b16ce0b66ffeb70479baa0095e06495a352debe12894b81ab98dbd40d93d43cd",
+      "skillPath": "plugins/expo/skills/expo-animation/SKILL.md",
+      "source": "expo/skills",
+      "sourceType": "github"
+    },
+    "expo-data-fetching": {
+      "commit": "1223b9b2e3e2081f6728369472601990515d9c58",
+      "computedHash": "bda9f3549d963b6c518f1c34646b55cc1ec751ed69c128356b7ecb2f371d6c94",
+      "skillPath": "plugins/expo/skills/expo-data-fetching/SKILL.md",
+      "source": "expo/skills",
+      "sourceType": "github"
+    },
+    "expo-router": {
+      "commit": "1223b9b2e3e2081f6728369472601990515d9c58",
+      "computedHash": "ee023d92fdf52f8ddf50c267b72e453e592249110e9ad262ed186248bc296199",
+      "skillPath": "plugins/expo/skills/expo-router/SKILL.md",
+      "source": "expo/skills",
+      "sourceType": "github"
+    },
+    "supabase-postgres-best-practices": {
+      "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "computedHash": "3eb972c2d7c818e544e35cc33ea8d7147d4d78ae08142ef40037b0fbac7a2505",
+      "skillPath": "skills/supabase-postgres-best-practices/SKILL.md",
+      "source": "supabase/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

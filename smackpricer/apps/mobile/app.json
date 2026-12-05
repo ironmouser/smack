@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "SmackPricer",
+    "slug": "smackpricer",
+    "version": "1.0.0",
+    "scheme": "smackpricer",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.smackpricer.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "SmackPricer uses your camera to scan shelf tags and capture local deals.",
+        "NSLocationWhenInUseUsageDescription": "SmackPricer uses your location to find nearby store deals within 100m."
+      }
+    },
+    "android": {
+      "package": "com.smackpricer.app",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow SmackPricer to scan shelf tags and product barcodes."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow SmackPricer to find nearby store deals."
+        }
+      ],
+      "expo-notifications"
+    ]
+  }
+}
