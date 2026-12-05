@@ -1,4 +1,4 @@
-import Redis from 'ioredis';
+import { Redis } from 'ioredis';
 import type { PriceOffer } from './serp.js';
 import type { SmackVariants } from './gemini.js';
 
